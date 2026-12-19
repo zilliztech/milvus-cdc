@@ -1,4 +1,13 @@
-# Milvus-CDC
+# Milvus-CDC (Deprecated)
+
+> [!WARNING]
+> **This repository has been ARCHIVED and is no longer maintained.**
+>
+> Starting from **Milvus 2.6**, cross-cluster replication (CDC) is built directly into [milvus-io/milvus](https://github.com/milvus-io/milvus) as native WAL-based primary/standby replication — a standalone `milvus-cdc` service is no longer needed.
+>
+> - **Milvus >= 2.6** *(both source and target clusters on 2.6+)*: Use built-in Milvus CDC. See the [Milvus CDC Overview](https://milvus.io/docs/milvus_cdc_overview.md) and [Setup Guide](https://milvus.io/docs/set_up_cdc_replication.md) ([architecture details](https://github.com/milvus-io/milvus/blob/master/docs/agent_guides/streaming-system/replication/replicate.md)). Report issues or feature requests in [milvus-io/milvus/issues](https://github.com/milvus-io/milvus/issues).
+> - **Milvus <= 2.5**: This repository remains available as-is (see [v2.5 CDC docs](https://milvus.io/docs/v2.5.x/milvus-cdc-overview.md)), but is frozen — no new features or bug fixes will be released.
+> - **Migrating from <= 2.5 to >= 2.6**: Built-in CDC does not replicate across 2.5 and 2.6 clusters; use rolling upgrade or [milvus-backup](https://github.com/zilliztech/milvus-backup) instead.
 
 CDC is "Change Data Capture", and Milvus-CDC is a change data capture tool for Milvus. It can capture the changes of upstream Milvus collections and sink them to downstream Milvus. This will bring the following benefits:
 
